@@ -1,11 +1,11 @@
 @font-face {
     font-family: 'LeagueGothic';
-    src: url('../fonts/LeagueGothic.otf') format('opentype'); 
+    src: url('/fonts/League_Gothic-webfont.eot') format('opentype'); 
 }
 
 @font-face {
     font-family: 'AcknowledgementMedium';
-    src: url('../fonts/Acknowledgement.otf') format('opentype');
+    src: url('/fonts/Acknowledgement-webfont.eot') format('opentype');
 }
 
 * {
