@@ -1,13 +1,20 @@
+/* ==========================================================================
+   1. FUENTES 
+   ========================================================================== */
 @font-face {
     font-family: 'LeagueGothic';
-    src: url('/fonts/League_Gothic-webfont.eot') format('opentype'); 
+    /* Si el archivo es .eot no es opentype. Eliminamos el format o ponemos el correcto */
+    src: url('../fonts/League_Gothic-webfont.eot'); 
 }
 
 @font-face {
     font-family: 'AcknowledgementMedium';
-    src: url('/fonts/Acknowledgement-webfont.eot') format('opentype');
+    src: url('../fonts/Acknowledgement-webfont.eot');
 }
 
+/* ==========================================================================
+   2. ESTILOS BASE
+   ========================================================================== */
 * {
     margin: 0;
     padding: 0;
@@ -20,6 +27,9 @@
     text-shadow: none;
 }
 
+/* ==========================================================================
+   3. ESTRUCTURA DEL FORMULARIO
+   ========================================================================== */
 form {
     margin: 10px auto;
     border: solid 2px #888;
@@ -28,7 +38,8 @@ form {
     text-align: center;
     padding: 20px;
     background-color: rgba(0,0,0,0.2);
-    background-image: url('/imgs-registro/bg-form.png');
+    /* Ruta relativa corregida */
+    background-image: url('../imgs-registro/bg-form.png');
     background-repeat: no-repeat;
     background-position: bottom center;
 }
@@ -40,7 +51,7 @@ form h1 {
     font-family: 'AcknowledgementMedium', sans-serif;
     font-size: 2.5em;
     padding: 40px 0;
-    background-image: url('/imgs-registro/bg-formtitle-left.png'), url('/imgs-registro/bg-formtitle-right.png');
+    background-image: url('../imgs-registro/bg-formtitle-left.png'), url('../imgs-registro/bg-formtitle-right.png');
     background-position: left center, right center;
     background-repeat: no-repeat;
     background-size: 100px auto;
@@ -55,6 +66,9 @@ label {
     font-size: 1.3em;
 }
 
+/* ==========================================================================
+   4. INPUTS
+   ========================================================================== */
 input { 
     color: #282828;
     background-color: transparent;
@@ -68,21 +82,20 @@ input {
     padding: 5px 35px;
     width: 50%;
     text-align: center;
-    /* Propiedades base para los iconos de validación */
     background-repeat: no-repeat;
     background-position: right center;
 }
 
 input:required {
-    background-image: url('/imgs-registro/required.png');
+    background-image: url('../imgs-registro/required.png');
 }
 
 input:focus:valid {
-    background-image: url('/imgs-registro/valid.png');
+    background-image: url('../imgs-registro/valid.png');
 }
 
 input:focus:invalid {
-    background-image: url('/imgs-registro/invalid.png');
+    background-image: url('../imgs-registro/invalid.png');
 }
 
 input[type="checkbox"] { 
@@ -94,13 +107,15 @@ input[type="checkbox"] {
 
 input[type="range"] { border: none; }
 
-/* Corrección: inline-block para que el navegador acepte el ancho de 40px */
 label[for=cantidad], #cantidad { display: inline-block; }
 #cantidad { 
     width: 40px; 
     padding: 0; 
 }
 
+/* ==========================================================================
+   5. BOTÓN
+   ========================================================================== */
 #registro-submit {
     cursor: pointer;
     border: none;
